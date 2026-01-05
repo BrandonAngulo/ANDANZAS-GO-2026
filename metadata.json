@@ -1,0 +1,11 @@
+{
+  "name": "Andanzas GO",
+  "description": "A cultural exploration and navigation progressive web app for the city of Cali, featuring an interactive map, event listings, thematic routes, and AI-powered suggestions.",
+<<<<<<< HEAD
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+=======
+  "requestFramePermissions": []
+>>>>>>> c12af4d34c43177ea73be8127165173b4d95e3a3
+}
